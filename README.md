@@ -1,26 +1,54 @@
-# Eastvantage Data Engineer Assignment
+Eastvantage Data Engineer Assignment
 
-## Setup
+Overview This project implements the Eastvantage Data Engineer
+Assignment using two approaches: 1. SQL solution 2. Pandas (Python)
+solution
 
-Install dependencies
+The program connects to a SQLite database, retrieves transaction data,
+filters customers aged 18–35, calculates the total quantity of each item
+purchased per customer, and exports the results to CSV files.
+
+  --------------------------------------------------
+  Project Structure
+  --------------------------------------------------
+  Database Connection (Python)
+
+  import sqlite3
+
+  # connect to SQLite database conn =
+  sqlite3.connect(“data/database.db”)
+
+  # create cursor cursor = conn.cursor()
+
+  print(“Connected to database”)
+  --------------------------------------------------
+
+Setup Instructions
+
+1.  Install Dependencies
+
+pip install pandas
+
+OR
 
 pip install -r requirements.txt
 
-## Run SQL Solution
+  --------------------------------------------------
+  2. Run SQL Solution
+  --------------------------------------------------
+  3. Run Pandas Solution
 
-python sql_solution.py
+  python pandas_solution.py
 
-## Run Pandas Solution
+  This script: - reads database tables using
+  pandas - performs joins and aggregation -
+  generates output_pandas.csv
+  --------------------------------------------------
 
-python pandas_solution.py
+Output Format Example
 
-## Output
+Customer;Age;Item;Quantity 1;21;x;10 2;23;x;1 2;23;y;1 2;23;z;1 3;35;z;2
 
-CSV file format:
+------------------------------------------------------------------------
 
-Customer;Age;Item;Quantity
-
-## Notes
-
-Items with total quantity = 0 are excluded.
-NULL quantities are treated as not purchased.
+Author Chirag Mohan
